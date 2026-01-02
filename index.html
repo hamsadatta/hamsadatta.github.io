@@ -1,49 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamsa Datta Perur</title>
-    <style>
-        body {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            text-align: center;
-        }
-        img, svg {
-            max-width: 75%;
-            height: auto;
-            margin-bottom: 20px;
-        }
-        h1, p {
-            color: #333;
-            margin: 0;
-        }
-        footer {
-            position: absolute;
-            bottom: 10px;
-            font-size: 12px;
-            color: #999;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>Hamsa Datta Perur</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <img src="images/aboutme.svg" alt="Under Construction Image">
-    <h1>Page under construction.</h1>
-    <p>Stay tuned...</p>
-<!--     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
-        <!-- Your SVG content here -->
-<!--         <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red" /> -->
-<!--     </svg> --> -->
-    <footer>
-        &copy; 2025 Hamsa Datta Perur. All rights reserved.
-    </footer>
+
+<header class="navbar">
+  <div class="navbar-inner">
+    <div class="site-title">
+    <a href="index.html">Hamsa Datta Perur</a>
+    </div>
+    <nav>
+      <a href="index.html" class="active">About</a>
+      <a href="braindump.html">Braindump</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+    <section class="left">
+        <img src="assets/images/profile.jpg" alt="Profile Photo" class="profile-img">
+
+       <div class="social-links">
+      
+        <a href="https://www.linkedin.com/in/hamsadatta" target="_blank" aria-label="LinkedIn" class="social-icon">
+          <img src="assets/icons/linkedin.svg" alt="LinkedIn">
+        </a>
+         <a href="https://github.com/hamsadatta" target="_blank" aria-label="GitHub" class="social-icon">
+          <img src="assets/icons/github.svg" alt="GitHub">
+        </a>
+
+        <a href="https://x.com/HamsaDatta" target="_blank" aria-label="Twitter" class="social-icon">
+          <img src="assets/icons/twitter.svg" alt="Twitter">
+        </a>
+      </div>
+
+
+        <!-- <p class="email">
+            (yourname) at (domain) dot (com)
+        </p> -->
+    </section>
+
+    <section class="right">
+    <h1>About me</h1>
+	    <p>
+		I am an Embedded Software Test Engineer working at Agile Robots SE in Munich, Germany, 
+    where I focus on embedded software testing and validation for robotic systems. I hold a Master’s 
+    degree in Autonomous Systems from Hochschule Bonn-Rhein-Sieg University of Applied Sciences,
+    with academic experience in mobile manipulation, robotic perception. 
+	    </p>
+
+	    <p>
+		Outside of work, I enjoy cooking, photography, cycling, and traveling. This website serves as a personal space to 
+    document technical learnings, experiments, and thoughts through my braindump posts. Currently work in progress!
+    </p>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Hamsa Datta Perur. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
-
